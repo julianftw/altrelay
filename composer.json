@@ -20,7 +20,7 @@
     "szepeviktor/phpstan-wordpress": "^2.0",
     "phpunit/phpunit": "^11.0",
     "yoast/phpunit-polyfills": "^4.0",
-    "php-stubs/wp-cli-stubs": "^2.12"
+    "php-stubs/wp-cli-stubs": "^3.0"
   },
   "config": {
     "allow-plugins": {
